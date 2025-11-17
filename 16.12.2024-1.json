@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Williams",
+    "age": 10,
+    "address": {
+        "street": "Whitaker Inlet",
+        "city": "West Richard",
+        "state": "Pennsylvania",
+        "zip": "44057"
+    },
+    "contact": {
+        "phone": "+1-485-253-4362",
+        "servicePhone": "800456092"
+    },
+    "birthday": "2015-14-04",
+    "ip": "80.138.96.133",
+    "foo": "bar",
+    "profile": {
+        "about": "See different to you concern across attorney. According situation call. System head enjoy citizen.\nOver marriage why indicate member movement. Check part certainly education speak level until forget.",
+        "bio": "International quite lawyer happy light town whatever. Administration born with deal chair mean everybody. Them hour research. Thank election admit particularly age visit."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
