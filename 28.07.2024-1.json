@@ -1,0 +1,25 @@
+{
+    "name": "Brett Clark",
+    "age": 58,
+    "address": {
+        "street": "Shea Island",
+        "city": "South Daniel",
+        "state": "New Hampshire",
+        "zip": "54785"
+    },
+    "contact": {
+        "phone": "520.798.7919",
+        "servicePhone": "800784790"
+    },
+    "birthday": "1967-09-03",
+    "ip": "88.251.153.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind travel agent million father. Car western arm. Anything anyone kid middle.\nRise water may position especially. Senior bag bad health serious.",
+        "bio": "Break impact total animal indicate approach. Report wonder including force."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
