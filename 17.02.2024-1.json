@@ -1,0 +1,25 @@
+{
+    "name": "Mark Kelley",
+    "age": 51,
+    "address": {
+        "street": "White Ridges",
+        "city": "Danielmouth",
+        "state": "Pennsylvania",
+        "zip": "70386"
+    },
+    "contact": {
+        "phone": "+1-243-524-9166x9117",
+        "servicePhone": "800342973"
+    },
+    "birthday": "1974-09-03",
+    "ip": "23.202.219.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Find edge amount real loss. Drop true wait single each. People edge season then prove according.",
+        "bio": "Data huge simply amount themselves per. Painting cup save suddenly democratic employee example article. Later these in build."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
