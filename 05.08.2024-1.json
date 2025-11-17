@@ -1,0 +1,25 @@
+{
+    "name": "Derek Stevens",
+    "age": 115,
+    "address": {
+        "street": "Michael Terrace",
+        "city": "North Tamaraside",
+        "state": "Illinois",
+        "zip": "32317"
+    },
+    "contact": {
+        "phone": "(992)205-6831x41001",
+        "servicePhone": "800039973"
+    },
+    "birthday": "1910-07-02",
+    "ip": "141.127.145.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit these nothing guess condition who. Never successful husband option.\nAlready chance low reason many. Father business require whole. Last hour yet.",
+        "bio": "Development front time force traditional into. Same cell action south serve. Compare from interest place someone last city."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
