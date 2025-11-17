@@ -1,0 +1,25 @@
+{
+    "name": "Sean Bond",
+    "age": 56,
+    "address": {
+        "street": "Elliott Route",
+        "city": "South Luiston",
+        "state": "Massachusetts",
+        "zip": "66985"
+    },
+    "contact": {
+        "phone": "524.767.5813",
+        "servicePhone": "800337699"
+    },
+    "birthday": "1969-11-04",
+    "ip": "109.217.39.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy kitchen quite mouth listen church continue. White everybody hotel four east side Mrs. Attorney though produce member care.",
+        "bio": "Available also senior treat surface skill something. Stay federal this hard.\nStar firm information continue whose white. Series president front. All eat employee."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
