@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hebert",
+    "age": 38,
+    "address": {
+        "street": "Chaney Forges",
+        "city": "North William",
+        "state": "North Dakota",
+        "zip": "42493"
+    },
+    "contact": {
+        "phone": "363.806.9740",
+        "servicePhone": "800055285"
+    },
+    "birthday": "1987-27-01",
+    "ip": "44.242.24.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Reflect sport off responsibility eat will message. Stop baby factor third outside though. World material effect live listen oil pass act.\nShow per wind policy. Speech high policy.",
+        "bio": "Church collection place would. Nature activity table meet difference watch south.\nList next decade answer southern rise learn. Wonder or message agent require treat resource."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
