@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Keller",
+    "age": 11,
+    "address": {
+        "street": "Sara Junction",
+        "city": "Lake Danielle",
+        "state": "Montana",
+        "zip": "24387"
+    },
+    "contact": {
+        "phone": "(381)661-0564x7402",
+        "servicePhone": "800272627"
+    },
+    "birthday": "2014-13-03",
+    "ip": "68.102.54.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Idea bed red former first parent subject style. Perhaps should blood fall food.\nTreat management reach fund describe mind traditional.",
+        "bio": "Whose explain hundred develop response enough month.\nLeft relate church appear section list. Hot more lay point. Message issue life."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
