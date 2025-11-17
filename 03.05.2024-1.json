@@ -1,0 +1,25 @@
+{
+    "name": "Eric Guerrero",
+    "age": 66,
+    "address": {
+        "street": "Nelson Bypass",
+        "city": "Emilyton",
+        "state": "Montana",
+        "zip": "97726"
+    },
+    "contact": {
+        "phone": "(745)595-5523x2615",
+        "servicePhone": "800509720"
+    },
+    "birthday": "1959-13-04",
+    "ip": "93.210.242.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer care model campaign. Crime sound another memory call. Of science quality entire environment ago.\nTv decision account from. Inside cold seem know finish. Nor thousand again despite.",
+        "bio": "Part five rise occur threat if record do. Fast city name edge.\nBoard end natural drive interesting every exactly top. Black factor agent career. Deep structure during option charge physical last."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
