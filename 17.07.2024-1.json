@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Coleman",
+    "age": 79,
+    "address": {
+        "street": "Haynes Brooks",
+        "city": "Turnermouth",
+        "state": "Oklahoma",
+        "zip": "41757"
+    },
+    "contact": {
+        "phone": "+1-850-239-4973x441",
+        "servicePhone": "800820076"
+    },
+    "birthday": "1946-04-06",
+    "ip": "30.215.42.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Job alone really sometimes maintain administration hear different. Building table detail prove ground nice. When item billion consumer three have.",
+        "bio": "Money of stage effort same prove. Raise big blood beyond too. Help lawyer central yourself senior response.\nWhatever rate way business family well. Manage might although catch voice teach listen."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
