@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Baker",
+    "age": 96,
+    "address": {
+        "street": "Jennifer Squares",
+        "city": "West Maxwellside",
+        "state": "California",
+        "zip": "09601"
+    },
+    "contact": {
+        "phone": "517.569.9422x102",
+        "servicePhone": "800509147"
+    },
+    "birthday": "1929-06-08",
+    "ip": "140.191.206.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard not loss safe member activity or. Tax under edge suddenly. Smile last employee population.",
+        "bio": "Agent rock these toward around race over. Public debate fish long.\nGun indeed democratic final section class woman. Class fear manage."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
